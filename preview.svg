@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 460" width="1120" height="460" font-family="DejaVu Sans, sans-serif">
+<title>Shot locations and accuracy by zone</title>
+<rect x="0" y="0" width="1120" height="460" fill="#151719" rx="22"/>
+<defs>
+            <pattern id="wood" width="6" height="16" patternUnits="userSpaceOnUse">
+              <rect width="6" height="16" fill="#f1c38a"/>
+              <path d="M0 0h1v16H0zM3 0h1v16H3z" fill="#bb723a" opacity=".085"/>
+              <path d="M2 0h1v16H2zM5 0h1v16H5z" fill="#fff" opacity=".12"/>
+              <path d="M0 3h1m0 6h1m0-8h1m0 11h1m0-5h1m0-3h1M0 0v16M1 0v16M2 0v16M3 0v16M4 0v16M5 0v16" stroke="#9f5e32" stroke-width=".04" opacity=".43"/>
+            </pattern>
+            <clipPath id="floor">
+<rect width="50" height="47"/>
+</clipPath>
+          </defs>
+<g transform="translate(54 32) scale(8.4)">
+<g fill="none" stroke="#573623" stroke-width=".15" clip-path="url(#floor)">
+            <rect width="50" height="47" fill="url(#wood)" stroke="none"/>
+            <path d="M3 0v14.1978a23.75 23.75 0 0 0 44 0V0" fill="#fff1d7" fill-opacity=".3"/>
+            <path d="M17 0v19h16V0" fill="#fb753a" fill-opacity=".72"/>
+            <path d="M19 19a6 6 0 0 0 12 0M21 5.25a4 4 0 0 0 8 0"/>
+            <path d="M19 19a6 6 0 0 1 12 0" stroke-dasharray="1 1"/>
+            <path d="M19 47a6 6 0 0 1 12 0M23 47a2 2 0 0 1 4 0M0 28h3M47 28h3M0 14h3M47 14h3"/>
+            <path d="M22 4h6M25 4v.5" stroke-width=".42"/>
+            <circle cx="25" cy="5.25" r=".75" stroke="#461f10" stroke-width=".32"/>
+            <text x="25" y="37" text-anchor="middle" font-size="2.2" font-weight="900" letter-spacing=".6" fill="#75411a" stroke="none" opacity=".42">RIMPLOT</text>
+            <rect width="50" height="47" stroke-width=".58"/>
+          </g>
+<circle cx="2" cy="4" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<path d="M1.08 7.48l1.04 1.04m0-1.04l-1.04 1.04" stroke="#b32815" stroke-width=".37" stroke-linecap="round"/>
+<circle cx="3.9" cy="19" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<path d="M7.48 24.48l1.04 1.04m0-1.04l-1.04 1.04" stroke="#b32815" stroke-width=".37" stroke-linecap="round"/>
+<circle cx="12" cy="28" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<path d="M22.48 32.48l1.04 1.04m0-1.04l-1.04 1.04" stroke="#b32815" stroke-width=".37" stroke-linecap="round"/>
+<circle cx="28" cy="32" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<path d="M31.48 30.48l1.04 1.04m0-1.04l-1.04 1.04" stroke="#b32815" stroke-width=".37" stroke-linecap="round"/>
+<circle cx="40" cy="27" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<path d="M43.48 22.48l1.04 1.04m0-1.04l-1.04 1.04" stroke="#b32815" stroke-width=".37" stroke-linecap="round"/>
+<path d="M45.48 18.48l1.04 1.04m0-1.04l-1.04 1.04" stroke="#b32815" stroke-width=".37" stroke-linecap="round"/>
+<circle cx="48" cy="11" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<circle cx="48" cy="6" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<path d="M8.48 12.48l1.04 1.04m0-1.04l-1.04 1.04" stroke="#b32815" stroke-width=".37" stroke-linecap="round"/>
+<circle cx="15" cy="21" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<path d="M20.48 16.48l1.04 1.04m0-1.04l-1.04 1.04" stroke="#b32815" stroke-width=".37" stroke-linecap="round"/>
+<circle cx="19" cy="12" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<circle cx="24" cy="8" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<circle cx="28" cy="7" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<path d="M24.48 5.48l1.04 1.04m0-1.04l-1.04 1.04" stroke="#b32815" stroke-width=".37" stroke-linecap="round"/>
+<circle cx="23" cy="4" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<circle cx="27" cy="4" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<path d="M34.48 9.48l1.04 1.04m0-1.04l-1.04 1.04" stroke="#b32815" stroke-width=".37" stroke-linecap="round"/>
+<circle cx="39" cy="19" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<circle cx="29" cy="13" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<path d="M30.48 16.48l1.04 1.04m0-1.04l-1.04 1.04" stroke="#b32815" stroke-width=".37" stroke-linecap="round"/>
+<circle cx="25" cy="20" r=".65" fill="#19362b" stroke="white" stroke-width=".19"/>
+<path d="M14.48 26.48l1.04 1.04m0-1.04l-1.04 1.04" stroke="#b32815" stroke-width=".37" stroke-linecap="round"/>
+</g>
+<text x="531" y="63" font-size="15" fill="#ff905f" font-weight="700" >R I M P L O T    /    S A M P L E    S E S S I O N</text>
+<text x="527" y="144" font-size="72" fill="#fff" font-weight="700" >57.1%</text>
+<text x="805" y="142" font-size="22" fill="#ddd" font-weight="500" >16 / 28   ·   39 PTS</text>
+<text x="530" y="194" font-size="19" fill="#fff" font-weight="500" >At the rim</text>
+<rect x="717" y="180" width="233" height="13" fill="#34373f" rx="6"/>
+<rect x="717" y="180" width="186.4" height="13" fill="#ff7644" rx="6"/>
+<text x="980" y="194" font-size="19" fill="#fff" font-weight="700" >80%</text>
+<text x="530" y="244" font-size="19" fill="#fff" font-weight="500" >Paint</text>
+<rect x="717" y="230" width="233" height="13" fill="#34373f" rx="6"/>
+<rect x="717" y="230" width="116.5" height="13" fill="#ff7644" rx="6"/>
+<text x="980" y="244" font-size="19" fill="#fff" font-weight="700" >50%</text>
+<text x="530" y="294" font-size="19" fill="#fff" font-weight="500" >Midrange</text>
+<rect x="717" y="280" width="233" height="13" fill="#34373f" rx="6"/>
+<rect x="717" y="280" width="139.79999999999998" height="13" fill="#ff7644" rx="6"/>
+<text x="980" y="294" font-size="19" fill="#fff" font-weight="700" >60%</text>
+<text x="530" y="344" font-size="19" fill="#fff" font-weight="500" >Corner 3</text>
+<rect x="717" y="330" width="233" height="13" fill="#34373f" rx="6"/>
+<rect x="717" y="330" width="174.75" height="13" fill="#ff7644" rx="6"/>
+<text x="980" y="344" font-size="19" fill="#fff" font-weight="700" >75%</text>
+<text x="530" y="394" font-size="19" fill="#fff" font-weight="500" >Above the break</text>
+<rect x="717" y="380" width="233" height="13" fill="#34373f" rx="6"/>
+<rect x="717" y="380" width="93.2" height="13" fill="#ff7644" rx="6"/>
+<text x="980" y="394" font-size="19" fill="#fff" font-weight="700" >40%</text>
+</svg>
